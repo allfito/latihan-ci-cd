@@ -1,4 +1,4 @@
-const { tambah } = require("../src/main");
+const { tambah, kurang } = require("../src/main");
 
 describe("main", () => {
   test("tambah(1, 2) === 3", () => {
@@ -7,5 +7,13 @@ describe("main", () => {
 
   test("tambah(-1, 1) === 0", () => {
     expect(tambah(-1, 1)).toBe(0);
+  });
+
+  test("kurang(5, 3) === 2", () => {
+    expect(kurang(5, 3)).toBe(2);
+  });
+
+  test("kurang(3, 5) === -2", () => {
+    expect(kurang(3, 5)).toBe(-2);
   });
 });
