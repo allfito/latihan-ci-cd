@@ -1,0 +1,13 @@
+
+D:\Folder Utama\Dokumen\KOEEELIAHHH\SEMESTER_3\Standarisasi_Coding\Standarisasi_Coding\latihan-ci-cd\review\user.js
+  2:10  error  'p' is defined but never used                  no-unused-vars
+  3:14  error  'PASSWORD' is assigned a value but never used  no-unused-vars
+  4:10  error  'getData' is defined but never used            no-unused-vars
+  5:10  error  'hitungTotal' is defined but never used        no-unused-vars
+
+✖ 4 problems (4 errors, 0 warnings)
+
+Checking formatting...
+[[33mwarn[39m] review/README.md
+[[33mwarn[39m] review/user.js
+[[33mwarn[39m] Code style issues found in 2 files. Run Prettier with --write to fix.
